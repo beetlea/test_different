@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Психотесты</string>
+    <string name="test_title">Выберите тест</string>
+    <string name="test_description">Описание теста</string>
+    <string name="question">Вопрос</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="next">Следующий</string>
+    <string name="result">Результат</string>
+    <string name="score">Ваш результат</string>
+    <string name="rating">Оценка</string>
+    <string name="explanation">Пояснение</string>
+    <string name="back">Назад</string>
+</resources>
